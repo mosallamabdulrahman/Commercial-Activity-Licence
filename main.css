@@ -1,0 +1,545 @@
+:root {
+  --main-color: #0d6f6d;
+  --second-color: #83bd48;
+  --text-color: #787676;
+  --text-footer: #115a68;
+  --light-border: #78767621;
+
+  --font-weight-value: 600;
+  --font-size-value: 0.813rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Cairo", Arial, sans-serif;
+  background-color: #f0f0f0;
+  font-size: 0.875rem;
+}
+
+h6 {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.flex {
+  display: flex;
+}
+.items-center {
+  align-items: center;
+}
+.items-start {
+  align-items: flex-start;
+}
+.items-end {
+  align-items: flex-end;
+}
+.h-72 {
+  height: 72%;
+}
+.grid {
+  display: grid;
+}
+.bg-gray {
+  background-color: #e0e3e2;
+}
+.space-between {
+  justify-content: space-between;
+}
+.space-around {
+  justify-content: space-around;
+}
+
+.w-30 {
+  width: 30px;
+}
+.max-w-full {
+  max-width: 100%;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.p-8 {
+  padding: 8px;
+}
+
+.p-6 {
+  padding: 6px;
+}
+.p-4 {
+  padding: 4px;
+}
+.px-8 {
+  padding-right: 8px;
+  padding-left: 8px;
+}
+.py-0 {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.rounded-6 {
+  border-radius: 6px;
+}
+.rounded-8 {
+  border-radius: 8px;
+}
+.text-decoration {
+  text-decoration: none;
+}
+
+.bg-mainColor {
+  background-color: var(--main-color);
+}
+
+.bg-secondColor {
+  background-color: var(--second-color);
+}
+
+.text-gray {
+  color: var(--text-color);
+}
+.text-footer {
+  color: var(--text-footer);
+}
+
+.rounded-custom-top {
+  border-radius: 8px 8px 0 0;
+}
+.rounded-custom-bottm {
+  border-radius: 0 0 8px 8px !important;
+}
+.rounded-custom-togather-l {
+  border-radius: 8px 0 0 0 !important;
+}
+.rounded-custom-togather-r {
+  border-radius: 0 8px 0 0 !important;
+}
+
+.text-red {
+  color: red !important;
+}
+
+.text-white {
+  color: white !important;
+}
+
+.text-right {
+  text-align: right !important;
+}
+.dir-rtl {
+  direction: rtl !important;
+}
+.grid-re-1fr {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.mt-30 {
+  margin-top: 30px;
+}
+.mb-30 {
+  margin-bottom: 30px;
+}
+.mb-20 {
+  margin-bottom: 20px;
+}
+.mb-10 {
+  margin-bottom: 10px;
+}
+.mt-10 {
+  margin-top: 10px;
+}
+.-mt-10 {
+  margin-top: -10px;
+}
+.mb-30 {
+  margin-bottom: 30px;
+}
+.mr-30 {
+  margin-right: 30px;
+}
+.mr-15 {
+  margin-right: 15px;
+}
+.ml-15 {
+  margin-left: 15px;
+}
+.gap-30 {
+  gap: 30px;
+}
+.gap-35 {
+  gap: 35px;
+}
+.gap-20 {
+  gap: 20px;
+}
+.gap-15 {
+  gap: 15px;
+}
+.gap-8 {
+  gap: 8px;
+}
+.gap-5 {
+  gap: 5px;
+}
+.gap-2 {
+  gap: 2px;
+}
+.gap-3 {
+  gap: 3px;
+}
+.flex-column {
+  flex-direction: column;
+}
+.custom-border {
+  position: relative;
+  border-right: 1px solid var(--main-color);
+  border-left: 1px solid var(--second-color);
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  background: #f2f2f2;
+  overflow: hidden;
+}
+
+.br-contact {
+  border-right: 1px dashed var(--text-color);
+}
+
+.custom-border::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    var(--second-color) 50%,
+    var(--main-color) 50%
+  );
+}
+
+.container {
+  max-width: 49.6875rem; /* 795px */
+  margin: 0 auto;
+}
+
+.license-document {
+  background: #f6f6f6;
+  padding: 0 4.188rem 1rem;
+}
+.two-colors {
+  height: 0.7rem;
+  display: flex;
+  justify-content: space-between;
+}
+.two-colors .first-color {
+  background-color: var(--main-color);
+  flex: 1;
+}
+.two-colors .second-color {
+  background-color: var(--second-color);
+  flex: 1;
+}
+
+header {
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+header div {
+  text-align: center;
+}
+header div img {
+  max-width: 100%;
+}
+
+.section-titles {
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: -20px;
+}
+.section-titles h1:not(:last-child) {
+  color: var(--main-color);
+  margin-bottom: -15px;
+}
+.section-titles h1:last-child {
+  color: var(--second-color);
+  word-spacing: 0.25em;
+}
+.tables {
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+.tables-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.tables-3-has-qr {
+  grid-template-columns: 2fr 1fr 2fr;
+}
+.fs-two-head {
+  font-size: 11px;
+}
+
+.div-has-qr2 {
+}
+.with-rows-gray {
+  background-color: #e0e3e2;
+  background-image: repeating-linear-gradient(
+    -135deg,
+    rgba(0, 0, 0, 0.05) 0px,
+    rgba(0, 0, 0, 0.05) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+.middle-3colums {
+  border-right: 1px solid var(--light-border);
+  border-left: 1px solid var(--light-border);
+}
+.middle-3colums-qr {
+  margin: 0 20px;
+}
+.middle-3colums-qr > div {
+  border-radius: 6px 6px 0 0;
+  border: 1px solid var(--second-color);
+}
+.middle-3colums-qr div:last-child {
+  border-radius: 0 0 6px 6px;
+}
+.text-b-qr {
+}
+.value {
+  background-color: #f2f2f2;
+  text-align: center;
+}
+.value h5 {
+  font-size: var(--font-size-value);
+  font-weight: var(--font-weight-value);
+  word-spacing: 0.2em;
+}
+.p-value {
+  word-spacing: 0.15em;
+  font-size: 9px;
+  font-weight: 500;
+}
+.contact-row {
+  position: relative;
+  flex-wrap: nowrap;
+  border-right: 1px solid var(--main-color);
+  border-bottom: 1px solid var(--main-color);
+  border-radius: 0 0 35px;
+  padding-right: 20px;
+}
+
+/* أيقونة الهاتف (زي ما هي) */
+.contact-row .div-has-iphone {
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--second-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-row .div-has-iphone i {
+  font-size: 20px;
+  color: var(--second-color);
+}
+
+.care-span {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* باقي الأيقونات */
+.parent-icon {
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--second-color);
+  border-radius: 50%;
+}
+.parent-icon i {
+  font-size: 10px;
+  color: var(--second-color);
+}
+
+/* النصوص بجانب الأيقونات */
+.text-footer {
+  color: var(--text-footer);
+  font-weight: 500;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+/* فاصل الهاتف */
+.details-contact {
+  padding-right: 6px;
+}
+
+/* استجابة للشاشات الأصغر */
+@media (max-width: 768px) {
+  .parent-icon {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+  }
+  .parent-icon i {
+    font-size: 10px;
+  }
+  .text-footer {
+    font-size: 0.7rem;
+  }
+}
+@media (max-width: 720px) {
+  .section-titles {
+    margin-top: 0;
+  }
+  h6 {
+    font-size: 10px;
+  }
+  .license-document {
+    padding: 0 2.188rem 1rem;
+  }
+}
+@media (max-width: 675px) {
+  h6 {
+    font-size: 9px;
+  }
+  .value h5 {
+    font-size: 11px;
+  }
+}
+@media (max-width: 670px) {
+  .middle-3colums-qr {
+    margin: 0 15px;
+  }
+  .middle-3colums-qr {
+  }
+}
+@media (max-width: 640px) {
+  .socail-icons {
+    gap: 4px;
+  }
+  .br-contact {
+    gap: 5px;
+  }
+  .text-footer {
+    font-size: 8px;
+  }
+  .care-span {
+    font-size: 8.5px;
+  }
+  .details-contact h1 {
+    font-size: 15px;
+    margin-top: -5px;
+  }
+  .contact-row .div-has-iphone {
+    width: 25px;
+    height: 25px;
+  }
+  .contact-row .div-has-iphone i {
+    font-size: 15px;
+  }
+}
+@media (max-width: 620px) {
+  .middle-3colums-qr {
+    margin: 0 10px;
+  }
+}
+
+@media (max-width: 575px) {
+  h6 {
+    font-size: 10px;
+  }
+  .value h5 {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 520px) {
+  h6 {
+    font-size: 8px;
+  }
+  .license-document {
+    padding: 0 0.8rem 1rem;
+  }
+  header {
+    gap: 5px;
+  }
+  .section-titles h1:last-child {
+    word-spacing: 0;
+    font-size: 1.5rem;
+  }
+  .p-value {
+    word-spacing: 0.15em;
+    font-size: 7.5px;
+  }
+  .section-titles h1 {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 425px) {
+}
+@media (max-width: 500px) {
+  .middle-3colums-qr {
+    margin: 0 5px;
+  }
+}
+@media (max-width: 480px) {
+  h6 {
+    font-size: 7px;
+  }
+  .value h5 {
+    font-size: 8.5px;
+  }
+  .parent-icon {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+  }
+  .parent-icon i {
+    font-size: 9px;
+  }
+  .contact-row > div {
+    gap: 4px;
+  }
+  .care-span {
+    font-size: 7px;
+  }
+}
+@media (max-width: 441px) {
+  .details-contact {
+    padding-right: 3px;
+  }
+  .text-footer {
+    font-size: 7px;
+  }
+  .contact-row {
+    border-radius: 0 0 20px;
+    padding-right: 5px;
+  }
+  div .parent-icon > i.fa-brands.fa-twitter {
+    gap: 2px;
+  } 
+  .div-has-iphone,
+  .gapMedia {
+    gap: 2px;
+  }
+  .pMedia {
+    padding: 2px 6px;
+  }
+}
